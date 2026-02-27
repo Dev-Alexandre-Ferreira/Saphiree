@@ -12,23 +12,6 @@ body {
   background-color: #eeeeee;
 }
 
-.teste:visited {
-  color: red;
-}
-
-.teste:hover {
-  background-color: #0e333d;
-  padding: 20px 50px;
-  color: #fff;
-  border-radius: 50px;
-  transition: 1s;
-}
-
-.teste:active {
-  background-color: yellow;
-  color: #000;
-}
-
 .global {
   max-width: 1200px;
   margin: 0 auto;
